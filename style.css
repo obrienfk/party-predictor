@@ -1,0 +1,111 @@
+/* ================== BODY & GENERAL LAYOUT ================== */
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+    line-height: 1.5;
+    background-color: #fff8f0; /* subtle party vibe */
+    color: #333;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #ff5722;
+  }
+  
+  p {
+    margin: 0.5rem 0;
+  }
+  
+  .control {
+    margin-bottom: 2.5rem; /* spacing between sliders */
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  /* ================== LABELS & DESCRIPTION ================== */
+  label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  .value {
+    font-weight: normal;
+    margin-left: 0.5rem;
+    color: #555;
+  }
+  
+  .description {
+    font-style: italic;
+    margin-top: 0.5rem;
+    color: #666;
+  }
+  
+  /* ================== SLIDER BASE ================== */
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 4px;
+    outline: none;
+  }
+  
+  /* Track (WebKit) */
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 8px;
+    background: linear-gradient(90deg, #ff9800, #ffc107, #ff5722);
+    border-radius: 4px;
+  }
+  
+  /* Track (Firefox) */
+  input[type="range"]::-moz-range-track {
+    height: 8px;
+    background: linear-gradient(90deg, #ff9800, #ffc107, #ff5722);
+    border-radius: 4px;
+  }
+  
+  /* Thumb (WebKit) */
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    background: #fff;
+    border: 3px solid #ff5722;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-top: -7px; /* centers thumb on track */
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+  
+  input[type="range"]::-webkit-slider-thumb:hover {
+    background-color: #ffe0b2;
+    transform: scale(1.1);
+  }
+  
+  /* Thumb (Firefox) */
+  input[type="range"]::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    background: #fff;
+    border: 3px solid #ff5722;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+  
+  input[type="range"]::-moz-range-thumb:hover {
+    background-color: #ffe0b2;
+    transform: scale(1.1);
+  }
+  
+  /* Remove focus outline */
+  input[type="range"]:focus {
+    outline: none;
+  }

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Party Predictor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🎉 Party Predictor 🎉</h1>
+    <p>Tell us about your upcoming party…</p>
+
+    <div class="control">
+      <label for="booze">
+        How boozy will it be?
+        <span class="value" id="boozeValue"></span>
+      </label>
+      <input
+        type="range"
+        id="booze"
+        min="1"
+        max="10"
+        value="5"
+      />
+      <p class="description" id="boozeDescription"></p>
+    </div>
+
+    <div class="control">
+      <label for="late">
+        How late will it run?
+        <span class="value" id="lateValue"></span>
+      </label>
+      <input
+        type="range"
+        id="late"
+        min="1"
+        max="10"
+        value="5"
+      />
+      <p class="description" id="lateDescription"></p>
+    </div>
+
+    <div class="control">
+        <label for="messiness">
+          How messy will it get?
+          <span class="value" id="messinessValue"></span>
+        </label>
+        <input type="range" id="messiness" min="1" max="10" value="5">
+        <p class="description" id="messinessDescription"></p>
+      </div>
+      
+      <div class="control">
+        <label for="music">
+          How loud is the music?
+          <span class="value" id="musicValue"></span>
+        </label>
+        <input type="range" id="music" min="1" max="10" value="5">
+        <p class="description" id="musicDescription"></p>
+      </div>
+      
+      <div class="control">
+        <label for="dance">
+          How intense is the dancing?
+          <span class="value" id="danceValue"></span>
+        </label>
+        <input type="range" id="dance" min="1" max="10" value="5">
+        <p class="description" id="danceDescription"></p>
+      </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
